@@ -1,0 +1,2 @@
+
+Analog video synthesizer aesthetic inspired by LZX modular gear. Recursive video feedback where each frame is zoomed, rotated, rippled and hue-shifted into the next, so moving objects leave smearing trails. Oscillator-driven color bands, posterized into hard steps, with difference blending and kaleidoscope symmetry. Saturated, rainbow-cycling neon on near-black. Foreground objects are chunky PS1-style low-poly shapes with flat shading, black outlines, snapped wobbly vertices and low-resolution pixels. Visuals get more intense as the player or performer does better.

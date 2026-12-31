@@ -1,0 +1,52 @@
+/* Synth Tunnel theme. JS mirror of these tokens: src/theme/tokens.js. */
+:root {
+  /* color — fixed */
+  --bg-page: #000;
+  --ink-fg: #fff;
+  --ink-outline: #000;
+  --ink-deep: #12001f;
+  --neon-green: #7dff5a;
+  --neon-pink: #ff2f92;
+  --hot-red: #ff2f55;
+  --task-yellow: #ffd23a;
+  --skin: #ffc9a0;
+
+  /* surfaces */
+  --surface-hub-floor: rgba(8, 0, 24, .88);
+  --surface-swarm: rgba(4, 2, 20, .55);
+  --surface-arena-a: rgba(30, 20, 60, .75);
+  --surface-arena-b: rgba(60, 45, 100, .6);
+  --surface-meadow-a: rgba(10, 60, 70, .72);
+  --surface-meadow-b: rgba(25, 95, 70, .55);
+
+  /* type */
+  --font-ui: 16px "Courier New", monospace;
+  --font-canvas: bold 12px monospace;
+  --size-h1: 42px;
+  --size-hud: 16px;
+  --size-canvas: 12px;
+
+  /* spacing / framing */
+  --hud-top-gap: 10px;
+  --hud-side: 14px;
+  --msg-pad: 24px;
+  --tile-arena: 30px;   /* game px (half-res) */
+  --tile-meadow: 24px;  /* game px */
+  --snap: 3px;          /* game px */
+  --sprite-px: 2px;     /* game px */
+
+  /* shadows (hard, no blur) */
+  --shadow-hud: 2px 2px #000;
+  --shadow-msg: 3px 3px #000;
+  --shadow-h1: 4px 4px #ff2f92;
+
+  /* motion (drivers live in src/content/config.js) */
+  --heat-rate: 3;
+  --dt-clamp: .05;
+  --walk-speed: 110px;
+}
+html,body{margin:0;height:100%;background:var(--bg-page);overflow:hidden;color:var(--ink-fg);font:var(--font-ui);touch-action:none;user-select:none;-webkit-user-select:none}
+canvas{position:fixed;inset:0;width:100%;height:100%;image-rendering:pixelated}
+#hud{position:fixed;left:var(--hud-side);right:var(--hud-side);top:calc(env(safe-area-inset-top,0px) + var(--hud-top-gap));display:flex;justify-content:space-between;font-weight:bold;text-shadow:var(--shadow-hud);pointer-events:none}
+#msg{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:var(--msg-pad);text-shadow:var(--shadow-msg);pointer-events:none}
+h1{font-size:var(--size-h1);margin:0;color:var(--neon-green);text-shadow:var(--shadow-h1)}
